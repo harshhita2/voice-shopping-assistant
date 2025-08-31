@@ -1,0 +1,120 @@
+[
+  {
+    "name": "milk",
+    "category": "dairy",
+    "brands": [
+      "amul",
+      "motherdairy"
+    ],
+    "price": 60,
+    "seasons": [
+      "all"
+    ],
+    "substitutes": [
+      "almond milk",
+      "soy milk"
+    ]
+  },
+  {
+    "name": "almond milk",
+    "category": "dairy alternatives",
+    "brands": [
+      "sofit"
+    ],
+    "price": 140,
+    "seasons": [
+      "all"
+    ],
+    "substitutes": [
+      "soy milk"
+    ]
+  },
+  {
+    "name": "rice",
+    "category": "grains",
+    "brands": [
+      "india gate"
+    ],
+    "price": 80,
+    "seasons": [
+      "all"
+    ],
+    "substitutes": [
+      "quinoa"
+    ]
+  },
+  {
+    "name": "apples",
+    "category": "produce",
+    "brands": [],
+    "price": 180,
+    "seasons": [
+      "winter"
+    ],
+    "substitutes": [
+      "pears"
+    ]
+  },
+  {
+    "name": "bananas",
+    "category": "produce",
+    "brands": [],
+    "price": 50,
+    "seasons": [
+      "summer"
+    ],
+    "substitutes": []
+  },
+  {
+    "name": "biscuits",
+    "category": "snacks",
+    "brands": [
+      "parle",
+      "britannia"
+    ],
+    "price": 30,
+    "seasons": [
+      "all"
+    ],
+    "substitutes": []
+  },
+  {
+    "name": "chips",
+    "category": "snacks",
+    "brands": [
+      "lays",
+      "balaji"
+    ],
+    "price": 20,
+    "seasons": [
+      "all"
+    ],
+    "substitutes": []
+  },
+  {
+    "name": "toothpaste",
+    "category": "personal care",
+    "brands": [
+      "colgate",
+      "pepsodent"
+    ],
+    "price": 120,
+    "seasons": [
+      "all"
+    ],
+    "substitutes": []
+  },
+  {
+    "name": "water",
+    "category": "beverages",
+    "brands": [
+      "bisleri",
+      "aquafina"
+    ],
+    "price": 20,
+    "seasons": [
+      "summer"
+    ],
+    "substitutes": []
+  }
+]

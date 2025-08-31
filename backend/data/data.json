@@ -1,0 +1,110 @@
+{
+  "users": {},
+  "lists": {
+    "demo": []
+  },
+  "history": {
+    "demo": {
+      "biscuits chips": {
+        "count": 1,
+        "lastBoughtAt": 1756198640350
+      },
+      "biscuit": {
+        "count": 1,
+        "lastBoughtAt": 1756198654602
+      },
+      "chips": {
+        "count": 4,
+        "lastBoughtAt": 1756575120042
+      },
+      "milk and": {
+        "count": 1,
+        "lastBoughtAt": 1756198668661
+      },
+      "milk": {
+        "count": 5,
+        "lastBoughtAt": 1756238786276
+      },
+      "bottle water": {
+        "count": 4,
+        "lastBoughtAt": 1756198859635
+      },
+      "pulse": {
+        "count": 2,
+        "lastBoughtAt": 1756198771479
+      },
+      "apples": {
+        "count": 6,
+        "lastBoughtAt": 1756293637167
+      },
+      "bottles water": {
+        "count": 1,
+        "lastBoughtAt": 1756198877491
+      },
+      "bananas": {
+        "count": 1,
+        "lastBoughtAt": 1756198894996
+      },
+      "dozen banana": {
+        "count": 2,
+        "lastBoughtAt": 1756198909291
+      },
+      "organic apples": {
+        "count": 1,
+        "lastBoughtAt": 1756200018743
+      },
+      "under $": {
+        "count": 2,
+        "lastBoughtAt": 1756200059492
+      },
+      "toothpaste": {
+        "count": 1,
+        "lastBoughtAt": 1756200078266
+      },
+      "s potato": {
+        "count": 2,
+        "lastBoughtAt": 1756238719447
+      },
+      "dozen bananas": {
+        "count": 1,
+        "lastBoughtAt": 1756238759395
+      },
+      "rice": {
+        "count": 1,
+        "lastBoughtAt": 1756238787380
+      },
+      "almond milk": {
+        "count": 1,
+        "lastBoughtAt": 1756293696934
+      },
+      "potatoes": {
+        "count": 4,
+        "lastBoughtAt": 1756573702502
+      },
+      "रिमूव पोटोज": {
+        "count": 1,
+        "lastBoughtAt": 1756573708768
+      },
+      "two chips": {
+        "count": 1,
+        "lastBoughtAt": 1756573791847
+      },
+      "three biscuits": {
+        "count": 1,
+        "lastBoughtAt": 1756573791847
+      },
+      "biscuits": {
+        "count": 3,
+        "lastBoughtAt": 1756575120042
+      },
+      "adverb": {
+        "count": 1,
+        "lastBoughtAt": 1756575146254
+      },
+      "a": {
+        "count": 1,
+        "lastBoughtAt": 1756575274055
+      }
+    }
+  }
+}
